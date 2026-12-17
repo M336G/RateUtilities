@@ -6,4 +6,5 @@ public:
     static bool ShowWeeklyButton;
 
     static bool ShowConfirmationMessage;
+    static bool ShowNonModeratorWarning;
 };

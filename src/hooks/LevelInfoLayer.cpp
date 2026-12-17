@@ -68,10 +68,10 @@ class $modify(LevelInfoLayer) {
                 CircleButtonSprite::createWithSpriteFrameName("gj_weeklyCrown_001.png"), 
                 [levelID](CCMenuItemSpriteExtra *) {
                     if (SettingsManager::ShowConfirmationMessage) {
-                        std::string message = "This will set the current level as the <cy>next weekly level</c>.\n";
+                        std::string message = "This will set the current level as the <cb>next weekly level</c>.\n";
                         if (!s_shownPermissionsWarning) {
                             message +=
-                                "This will <co>only work</c> if you have <cy>permissions to set weekly levels</c> on a GDPS!\n"
+                                "This will <co>only work</c> if you have <cb>permissions to set weekly levels</c> on a GDPS!\n"
                                 "Using it <co>without the mentioned permissions</c> will result in <cr>nothing happening</c> when you click Proceed.\n"
                                 "<cr>This will not be shown again.</c>\n";
                             

@@ -8,7 +8,7 @@
 	},
 	"id": "m336.rate-utilities",
 	"name": "Rate Utilities (GDPS only)",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "M336",
 	"description": "Adds rate utils. like daily/weekly buttons!",
 	"links": {
@@ -22,6 +22,10 @@
 	"tags": [ "online", "utility", "gdps" ],
 	"dependencies": { "geode.node-ids": ">=v1.23.3" },
 	"settings": {
+		"button-settings": {
+			"type": "title",
+			"name": "Button Settings"
+		},
 		"disable-daily-button": {
 			"name": "Disable Daily Button",
 			"description": "Disable the button appearing on the level page allowing you to set the level for daily easily",
@@ -34,9 +38,19 @@
 			"type": "bool",
 			"default": false
 		},
+		"other-settings": {
+			"type": "title",
+			"name": "Other Settings"
+		},
 		"disable-confirmation-message": {
 			"name": "Disable Confirmation Message",
 			"description": "Disable the confirmation message that appears when clicking on one of the buttons of this mod to set the next state of a level",
+			"type": "bool",
+			"default": false
+		},
+		"disable-non-moderator-warning": {
+			"name": "Disable Non-Moderator Warning",
+			"description": "Disable the warning message that appears once per session when you have no moderator badge",
 			"type": "bool",
 			"default": false
 		}
