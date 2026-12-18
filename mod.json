@@ -46,7 +46,7 @@
 			"name": "Override Daily Command",
 			"description": "Override the default '!daily' command for setting daily levels if your GDPS uses a different command",
 			"type": "string",
-			"filter": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!?",
+			"filter": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!?_/.",
 			"enable-if": "!disable-daily-button",
 			"default": "!daily"
 		},
@@ -54,7 +54,7 @@
 			"name": "Override Weekly Command",
 			"description": "Override the default '!weekly' command for setting weekly levels if your GDPS uses a different command",
 			"type": "string",
-			"filter": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!?",
+			"filter": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!?_/.",
 			"enable-if": "!disable-weekly-button",
 			"default": "!weekly"
 		},
