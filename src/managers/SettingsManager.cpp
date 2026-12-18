@@ -3,8 +3,6 @@
 
 using namespace geode::prelude;
 
-using namespace geode::prelude;
-
 bool SettingsManager::ShowDailyButton = true;
 bool SettingsManager::ShowWeeklyButton = true;
 std::string SettingsManager::DailyCommand = "!daily";
