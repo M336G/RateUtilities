@@ -8,7 +8,7 @@
 	},
 	"id": "m336.rate-utilities",
 	"name": "Rate Utilities (GDPS only)",
-	"version": "v1.0.1",
+	"version": "v1.0.2",
 	"developer": "M336",
 	"description": "Adds rate utils. like daily/weekly buttons!",
 	"links": {
@@ -38,6 +38,26 @@
 			"type": "bool",
 			"default": false
 		},
+		"override-settings": {
+			"type": "title",
+			"name": "Override Settings"
+		},
+		"override-daily-command": {
+			"name": "Override Daily Command",
+			"description": "Override the default '!daily' command for setting daily levels if your GDPS uses a different command",
+			"type": "string",
+			"filter": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!?",
+			"enable-if": "!disable-daily-button",
+			"default": "!daily"
+		},
+		"override-weekly-command": {
+			"name": "Override Weekly Command",
+			"description": "Override the default '!weekly' command for setting weekly levels if your GDPS uses a different command",
+			"type": "string",
+			"filter": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!?",
+			"enable-if": "!disable-weekly-button",
+			"default": "!weekly"
+		},
 		"other-settings": {
 			"type": "title",
 			"name": "Other Settings"
@@ -46,12 +66,14 @@
 			"name": "Disable Confirmation Message",
 			"description": "Disable the confirmation message that appears when clicking on one of the buttons of this mod to set the next state of a level",
 			"type": "bool",
+			"enable-if": "!disable-daily-button && !disable-weekly-button",
 			"default": false
 		},
 		"disable-non-moderator-warning": {
 			"name": "Disable Non-Moderator Warning",
 			"description": "Disable the warning message that appears once per session when you have no moderator badge",
 			"type": "bool",
+			"enable-if": "!disable-daily-button && !disable-weekly-button",
 			"default": false
 		}
 	}

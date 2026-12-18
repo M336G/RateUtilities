@@ -47,14 +47,14 @@ class $modify(LevelInfoLayer) {
                             [levelID](auto, bool btn2) {
                                 if (btn2) {
                                     GameLevelManager::sharedState()->uploadComment(
-                                        "!daily", CommentType::Level, levelID, 0
+                                        SettingsManager::DailyCommand, CommentType::Level, levelID, 0
                                     );
                                 }
                             }
                         );
                     } else {
                         GameLevelManager::sharedState()->uploadComment(
-                            "!daily", CommentType::Level, levelID, 0
+                            SettingsManager::DailyCommand, CommentType::Level, levelID, 0
                         );
                     }
                 }
@@ -87,14 +87,14 @@ class $modify(LevelInfoLayer) {
                             [levelID](auto, bool btn2) {
                                 if (btn2) {
                                     GameLevelManager::sharedState()->uploadComment(
-                                        "!weekly", CommentType::Level, levelID, 0
+                                        SettingsManager::WeeklyCommand, CommentType::Level, levelID, 0
                                     );
                                 }
                             }
                         );
                     } else {
                         GameLevelManager::sharedState()->uploadComment(
-                            "!weekly", CommentType::Level, levelID, 0
+                            SettingsManager::WeeklyCommand, CommentType::Level, levelID, 0
                         );
                     }
                 }
